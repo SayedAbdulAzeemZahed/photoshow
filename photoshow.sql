@@ -130,7 +130,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
-(1, 'king', 'king@gmail.com', '$2y$10$jBOQYv1HhN6GEZbKmin5luxzKS5uWNIiolM0l4SwlIBq9s0mbKRcq', 'WAVqYxgtRiVZVAp4Tp19YwWGPfSdgXlFZgVjmrgdvpXPeJ0mHZwPwoZ16hKe', '2019-03-19 01:38:21', '2019-03-19 01:38:21');
+(1, 'king', 'king@example.com', '$2y$10$placeholderplaceholderplaceholderplaceholder', 'PLACEHOLDER_TOKEN_00000000000000000000', '2019-03-19 01:38:21', '2019-03-19 01:38:21');
 
 --
 -- Indexes for dumped tables
